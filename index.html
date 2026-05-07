@@ -8,20 +8,75 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main class="page hero-page">
-    <section class="hero">
-      <div class="app-icon" aria-hidden="true">
-        <span class="star"></span>
-        <span class="heart"></span>
-        <span class="flower"></span>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Habit Board home">
+      <span class="brand-mark mini" aria-hidden="true">
+        <span class="mark-star"></span>
+        <span class="mark-heart"></span>
+        <span class="mark-dot"></span>
+      </span>
+      <span>Habit Board</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="support/">Support</a>
+      <a href="privacy/">Privacy</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="hero-copy">
+        <p class="eyebrow">Tiny wins, cute rewards</p>
+        <h1>Make consistency feel cute.</h1>
+        <p class="lede">A softer habit tracker where you place stickers instead of checking boxes. Build daily rituals, keep gentle streaks, and watch your boards grow over time.</p>
+        <div class="actions">
+          <a class="button primary" href="support/">Get Support</a>
+          <a class="button" href="privacy/">Read Privacy</a>
+        </div>
       </div>
-      <p class="eyebrow">Habit Board</p>
-      <h1>Make consistency feel cute.</h1>
-      <p class="lede">A softer habit tracker built around sticker boards, gentle streaks, and tiny daily wins.</p>
-      <div class="actions">
-        <a class="button primary" href="support/">Support</a>
-        <a class="button" href="privacy/">Privacy Policy</a>
+
+      <div class="phone-card" aria-label="Habit Board preview">
+        <div class="phone-top">
+          <div>
+            <span class="tiny-label">Skincare</span>
+            <strong>10 day streak</strong>
+          </div>
+          <span class="status-pill">placed today</span>
+        </div>
+        <div class="board-preview">
+          <span class="tape tape-one"></span>
+          <span class="sticker sticker-star pink"></span>
+          <span class="sticker sticker-heart mint"></span>
+          <span class="sticker sticker-star sky"></span>
+          <span class="sticker sticker-flower gold"></span>
+          <span class="sticker sticker-sparkle lavender"></span>
+          <div class="board-count">10 stickers · 10 day streak</div>
+        </div>
       </div>
+    </section>
+
+    <section class="feature-row" aria-label="Habit Board features">
+      <article class="feature-card">
+        <span class="feature-icon">✓</span>
+        <h2>Track gently</h2>
+        <p>Complete today, protect momentum with grace stickers, and keep coming back without guilt.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-icon">★</span>
+        <h2>Make it yours</h2>
+        <p>Unlock stickers, colors, themes, and custom boards that make your routines feel personal.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-icon">▦</span>
+        <h2>See progress</h2>
+        <p>Use boards, history, stats, and widgets to keep your habits visible in a prettier way.</p>
+      </article>
+    </section>
+
+    <section class="closing-card">
+      <p class="eyebrow">Habit Board Pro</p>
+      <h2>Unlock the full creative toolkit.</h2>
+      <p>Habit Board Pro adds unlimited boards, custom stickers, custom backgrounds, premium sticker packs, premium themes, and pretty exports.</p>
     </section>
   </main>
 </body>

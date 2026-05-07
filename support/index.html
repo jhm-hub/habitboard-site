@@ -8,37 +8,54 @@
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <main class="page">
-    <nav class="topbar">
-      <a href="../">Habit Board</a>
+  <header class="site-header">
+    <a class="brand" href="../" aria-label="Habit Board home">
+      <span class="brand-mark mini" aria-hidden="true">
+        <span class="mark-star"></span>
+        <span class="mark-heart"></span>
+        <span class="mark-dot"></span>
+      </span>
+      <span>Habit Board</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="../support/" aria-current="page">Support</a>
       <a href="../privacy/">Privacy</a>
     </nav>
+  </header>
 
-    <article class="card">
+  <main class="page legal-page">
+    <section class="legal-hero">
       <p class="eyebrow">Support</p>
       <h1>Need help with Habit Board?</h1>
-      <p class="lede small">We are happy to help with bugs, purchase issues, feedback, and account questions.</p>
+      <p class="lede small">Send us a note if something feels broken, confusing, slow, or not cute enough yet.</p>
+      <a class="button primary" href="mailto:support@habitboard.app">Email Support</a>
+    </section>
 
-      <section class="support-block">
+    <section class="support-grid">
+      <article class="help-card">
+        <span class="feature-icon">?</span>
         <h2>Contact</h2>
         <p>Email <a href="mailto:support@habitboard.app">support@habitboard.app</a> and include your device model, iOS version, and a short description of what happened.</p>
-      </section>
+      </article>
 
-      <section class="support-block">
+      <article class="help-card">
+        <span class="feature-icon">↻</span>
         <h2>Restore Habit Board Pro</h2>
-        <p>Open Habit Board, go to Settings, then use the restore purchase option on the Pro screen. Purchases are managed by Apple and tied to your Apple ID.</p>
-      </section>
+        <p>Open Habit Board, go to Settings, then use Restore Purchase. Purchases are managed by Apple and tied to your Apple ID.</p>
+      </article>
 
-      <section class="support-block">
+      <article class="help-card">
+        <span class="feature-icon">☁</span>
         <h2>iCloud Sync</h2>
-        <p>Make sure iCloud is enabled on your device and that Habit Board is allowed to use iCloud. Sync timing is handled by iOS and may take a little time after edits.</p>
-      </section>
+        <p>Make sure iCloud is enabled on your device and that Habit Board is allowed to use iCloud. Sync timing is handled by iOS.</p>
+      </article>
 
-      <section class="support-block">
+      <article class="help-card">
+        <span class="feature-icon">⌫</span>
         <h2>Data and Deletion</h2>
-        <p>Habit Board does not require a separate account. You can delete habits, stickers, and custom assets in the app. Removing the app from your device may remove local app data.</p>
-      </section>
-    </article>
+        <p>Habit Board does not require a separate account. You can delete habits, stickers, and custom assets in the app.</p>
+      </article>
+    </section>
   </main>
 </body>
 </html>
